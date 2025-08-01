@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beloved Ratih <3</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-heart"></i>
+                <span>Beloved Ratih</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">Our Story</a></li>
+                <li><a href="#memories" class="nav-link">Memories</a></li>
+                <li><a href="#timeline" class="nav-link">Timeline</a></li>
+                <li><a href="#letters" class="nav-link">Love Letters</a></li>
+                <li><a href="#bucket-list" class="nav-link">Dreams</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="floating-hearts">
+                <i class="fas fa-heart"></i>
+                <i class="fas fa-heart"></i>
+                <i class="fas fa-heart"></i>
+                <i class="fas fa-heart"></i>
+                <i class="fas fa-heart"></i>
+            </div>
+            <h1 class="hero-title">You & Me</h1>
+            <p class="hero-subtitle">A Love Story Written in the Stars</p>
+            <div class="hero-date">
+                <span>Together Since</span>
+                <div class="date-display">May 29, 2025</div>
+            </div>
+            <div class="days-counter">
+                <span id="days-together">0</span> days of happiness
+            </div>
+            <button class="cta-button" onclick="scrollToSection('about')">
+                Explore Our Journey
+                <i class="fas fa-arrow-down"></i>
+            </button>
+        </div>
+        <div class="hero-image">
+            <div class="image-frame">
+                <img src="img\Love.jpg" alt="Our Photo" id="hero-photo">
+                <div class="polaroid-text">Forever & Always</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">Our Love Story</h2>
+            <div class="about-content">
+                <div class="story-text">
+                    <div class="story-card">
+                        <h3>How We Met</h3>
+                        <p>The world seemed to stop, and I knew right then that you were someone special. From that very first conversation, I felt a connection that I had never experienced before.</p>
+                    </div>
+                    <div class="story-card">
+                        <h3>First Date</h3>
+                        <p>Do you remember our first date? I was so nervous, but you made everything feel so natural and comfortable. We talked for hours, laughed until our stomachs hurt, and I knew I wanted to spend many more moments like that with you.</p>
+                    </div>
+                    <div class="story-card">
+                        <h3>Falling Deeper</h3>
+                        <p>With every passing day, my love for you grows stronger. You've shown me what it means to love unconditionally, to support each other through thick and thin, and to build beautiful memories together, Love.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Memories Gallery -->
+    <section id="memories" class="memories">
+        <div class="container">
+            <h2 class="section-title">Our Beautiful Memories</h2>
+            <div class="gallery-filter">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="dates">Dates</button>
+                <button class="filter-btn" data-filter="adventures">Adventures</button>
+                <button class="filter-btn" data-filter="special">Special Moments</button>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-category="dates">
+                    <img src="img\First Date.jpg" alt="First Date">
+                    <div class="gallery-overlay">
+                        <h4>First Date</h4>
+                        <p>The beginning of our journey</p>
+                        <i class="fas fa-heart like-btn"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="dates">
+                    <img src="img\Food.jpg" alt="Food">
+                    <div class="gallery-overlay">
+                        <h4>Romantic Foodies</h4>
+                        <p>Food and conversations</p>
+                        <i class="fas fa-heart like-btn"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="adventures">
+                    <img src="img\Beach.jpg" alt="Beach">
+                    <div class="gallery-overlay">
+                        <h4>Beach Getaway</h4>
+                        <p>Sunset walks hand in hand</p>
+                        <i class="fas fa-heart like-btn"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="special">
+                    <img src="img\Together.jpg" alt="Together">
+                    <div class="gallery-overlay">
+                        <h4>Just Us</h4>
+                        <p>Perfect moments of togetherness</p>
+                        <i class="fas fa-heart like-btn"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline -->
+    <section id="timeline" class="timeline">
+        <div class="container">
+            <h2 class="section-title">Our Journey Timeline</h2>
+            <div class="timeline-container">
+                <div class="timeline-item">
+                    <div class="timeline-date">April 30, 2025</div>
+                    <div class="timeline-content">
+                        <h4>We Met</h4>
+                        <p>The day our story began. Who knew that a simple hello at Rapat Umum APEL Kloter 1 would lead to forever?</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">May 20, 2025</div>
+                    <div class="timeline-content">
+                        <h4>First Serious Meet</h4>
+                        <p>Our first serious meet together. You made it magical beyond words.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">May 29, 2025</div>
+                    <div class="timeline-content">
+                        <h4>First Day Being a Couple</h4>
+                        <p>Our first day being a couple. Start to creating memories.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">August 1, 2025</div>
+                    <div class="timeline-content">
+                        <h4>Now</h4>
+                        <p>65 days of love, laughter, and growing together. Here's to many more!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Love Letters -->
+    <section id="letters" class="letters">
+        <div class="container">
+            <h2 class="section-title">Love Letters</h2>
+            <div class="letters-container">
+                <div class="letter-card">
+                    <div class="letter-header">
+                        <i class="fas fa-envelope"></i>
+                        <span>To My Beloved</span>
+                        <small>August 1, 2025</small>
+                    </div>
+                    <div class="letter-content">
+                        <p>My Dearest Love,</p>
+                        <p>As I write this letter, my heart is full of gratitude for having you in my life. You are my sunshine on cloudy days, my anchor in stormy weather, and my greatest joy in every moment we share.</p>
+                        <p>Your smile lights up my world, and your laugh is my favorite melody. Thank you for being you, for loving me unconditionally, and for making every day an adventure.</p>
+                        <p>Forever yours,<br>With all my love ❤️</p>
+                    </div>
+                </div>
+                
+    <!-- Bucket List -->
+    <section id="bucket-list" class="bucket-list">
+        <div class="container">
+            <h2 class="section-title">Our Dreams & Bucket List</h2>
+            <div class="bucket-grid">
+                <div class="bucket-item">
+                    <div class="bucket-icon">
+                        <i class="fas fa-plane"></i>
+                    </div>
+                    <h4>Travel the World</h4>
+                    <p>Visit Paris, see the Northern Lights, explore Japan together</p>
+                    <div class="bucket-status">
+                        <i class="far fa-square"></i>
+                        <span>Planning</span>
+                    </div>
+                </div>
+                <div class="bucket-item">
+                    <div class="bucket-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h4>Our Dream Home</h4>
+                    <p>Build a cozy home with a garden where we can grow old together</p>
+                    <div class="bucket-status">
+                        <i class="far fa-square"></i>
+                        <span>Planning</span>
+                    </div>
+                </div>
+                <div class="bucket-item">
+                    <div class="bucket-icon">
+                        <i class="fas fa-mountain"></i>
+                    </div>
+                    <h4>Adventure Together</h4>
+                    <p>Go to beach, try new experiences</p>
+                    <div class="bucket-status">
+                        <i class="fas fa-check-square"></i>
+                        <span>Some Done!</span>
+                    </div>
+                </div>
+                <div class="bucket-item">
+                    <div class="bucket-icon">
+                        <i class="fas fa-ring"></i>
+                    </div>
+                    <h4>Forever Promise</h4>
+                    <p>Make our love official and promise forever to each other</p>
+                    <div class="bucket-status">
+                        <i class="far fa-square"></i>
+                        <span>Future</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-message">
+                    <h3>Made with Love for the love of my life</h3>
+                    <p>Every pixel, every word, every animation was crafted with you in mind.</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Our Love Story. Made with endless love.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Music Player (Optional) -->
+    <div class="music-player">
+        <button id="music-toggle">
+            <i class="fas fa-music"></i>
+        </button>
+        <audio id="background-music" loop>
+            <source src="sampai-jadi-debu.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
